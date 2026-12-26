@@ -9,7 +9,7 @@ import {
   Video,
 } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { BRAND, buildWhatsAppUrl } from '../config/brand';
+import { assetUrl, BRAND, buildWhatsAppUrl } from '../config/brand';
 import { submitQuoteLead } from '../lib/supabase';
 
 export interface QuotePrefill {
@@ -201,7 +201,7 @@ export function HeroQuoteSection({
       {!heroImgFailed && (
         <>
           <img
-            src="/images/hero-logistics.png"
+            src={assetUrl('images/hero-logistics.png')}
             alt=""
             onError={() => setHeroImgFailed(true)}
             className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"

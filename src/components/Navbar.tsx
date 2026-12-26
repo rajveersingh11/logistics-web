@@ -1,6 +1,6 @@
 import { History, Menu, Truck, X } from 'lucide-react';
 import { useState } from 'react';
-import { BRAND, NAV_LINKS } from '../config/brand';
+import { assetUrl, BRAND, NAV_LINKS } from '../config/brand';
 
 interface NavbarProps {
   onGetQuote: () => void;
@@ -23,7 +23,7 @@ export function Navbar({
         <a href="#" className="flex items-center gap-2.5 shrink-0">
           {!logoFailed ? (
             <img
-              src="/images/logo.png"
+              src={assetUrl('images/logo.png')}
               alt={BRAND.name}
               onError={() => setLogoFailed(true)}
               className="h-9 sm:h-10 w-auto object-contain"

@@ -1,3 +1,5 @@
+import { assetUrl } from '../config/brand';
+
 export interface ServiceItem {
   id: string;
   title: string;
@@ -128,7 +130,7 @@ export const FLEET_TRUCKS: FleetTruck[] = [
     bodyType: 'Closed Container',
     bestFor: '1 BHK / 2 BHK shifting or light commercial electronics & FMCG cartons.',
     idealVolume: 'Up to 590 cu. ft.',
-    imageSrc: '/images/fleet-14ft.png',
+    imageSrc: assetUrl('images/fleet-14ft.png'),
   },
   {
     id: '17ft',
@@ -138,7 +140,7 @@ export const FLEET_TRUCKS: FleetTruck[] = [
     bodyType: 'Closed Container',
     bestFor: 'Complete 2 BHK / compact 3 BHK homes or mid-size B2B wholesale dispatches.',
     idealVolume: 'Up to 770 cu. ft.',
-    imageSrc: '/images/fleet-17ft.png',
+    imageSrc: assetUrl('images/fleet-17ft.png'),
   },
   {
     id: '20ft',
@@ -148,7 +150,7 @@ export const FLEET_TRUCKS: FleetTruck[] = [
     bodyType: 'Closed Container',
     bestFor: '3 BHK / 4 BHK villas, office setups, and industrial machinery parts.',
     idealVolume: 'Up to 1,125 cu. ft.',
-    imageSrc: '/images/fleet-20ft.png',
+    imageSrc: assetUrl('images/fleet-20ft.png'),
   },
   {
     id: '32ft',
@@ -158,7 +160,7 @@ export const FLEET_TRUCKS: FleetTruck[] = [
     bodyType: 'Open / Container',
     bestFor: 'High-volume B2B FTL cargo, palletized e-commerce, and multi-home consolidations.',
     idealVolume: 'Up to 2,048 cu. ft.',
-    imageSrc: '/images/fleet-32ft.png',
+    imageSrc: assetUrl('images/fleet-32ft.png'),
   },
 ];
 

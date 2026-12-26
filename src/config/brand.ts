@@ -33,3 +33,7 @@ export const NAV_LINKS = [
 export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${BRAND.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
+
+export function assetUrl(path: string): string {
+  return `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+}

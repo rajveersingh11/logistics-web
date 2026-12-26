@@ -1,5 +1,5 @@
 import { MessageCircle, Printer, ShieldCheck, X } from 'lucide-react';
-import { BRAND, buildWhatsAppUrl } from '../config/brand';
+import { assetUrl, BRAND, buildWhatsAppUrl } from '../config/brand';
 import { formatINR, type SavedQuoteRecord } from '../utils/quoteCalculator';
 
 interface WrittenQuoteModalProps {
@@ -53,7 +53,7 @@ export function WrittenQuoteModal({ record, onClose }: WrittenQuoteModalProps) {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-[#e2e8f0]">
             <div>
               <img
-                src="/images/logo.png"
+                src={assetUrl('images/logo.png')}
                 alt={BRAND.name}
                 className="h-9 w-auto object-contain mb-1.5"
               />

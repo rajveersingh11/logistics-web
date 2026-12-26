@@ -1,6 +1,6 @@
 import { Mail, MapPin, MessageCircle, Phone, Truck } from 'lucide-react';
 import { useState } from 'react';
-import { BRAND, buildWhatsAppUrl } from '../config/brand';
+import { assetUrl, BRAND, buildWhatsAppUrl } from '../config/brand';
 
 interface FooterProps {
   onOpenAdmin: () => void;
@@ -21,7 +21,7 @@ export function Footer({ onOpenAdmin }: FooterProps) {
             {!logoFailed ? (
               <div className="inline-block bg-white rounded-md px-3 py-1.5 mb-3">
                 <img
-                  src="/images/logo.png"
+                  src={assetUrl('images/logo.png')}
                   alt={BRAND.name}
                   onError={() => setLogoFailed(true)}
                   className="h-8 w-auto object-contain"
